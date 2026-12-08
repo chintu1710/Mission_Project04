@@ -1,0 +1,52 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.util.zip.DataFormatException;
+
+import in.co.rays.proj04.bean.BaseBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+import in.co.rays.proj04.util.JDBCDataSource;
+
+public abstract class BaseModel<T extends BaseBean> {
+
+	public abstract long add(T bean) throws ApplicationException, DuplicateRecordException;
+
+	public abstract void update(T bean) throws ApplicationException, DuplicateRecordException;
+
+	public abstract String getTable();
+
+	public abstract T getBean();
+
+	public abstract String getWhereClause(T bean);
+
+	public Integer nextPK() throws DataFormatException {
+
+		Connection conn = null;
+
+		try {
+
+			conn = JDBCDataSource.getConnection();
+
+			PreparedStatement pstmt = conn.prepareStatement("SELECT MAX(ID) FROM " + getTable());
+
+			ResultSet rs = pstmt.executeQuery();
+
+			while (rs.next()) {
+
+				return rs.getInt(1);
+			}
+
+		} catch (Exception e) {
+
+				throw new DataFormatException("Exception in getting next primary key");
+
+		}finally {
+			
+			JDBCDataSource.closeConnection(conn);
+		}
+		return pk + 1;
+	}
+}

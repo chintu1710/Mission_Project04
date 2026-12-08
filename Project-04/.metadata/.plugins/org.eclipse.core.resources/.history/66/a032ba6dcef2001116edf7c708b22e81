@@ -1,0 +1,41 @@
+package in.co.rays.proj04.model;
+
+import in.co.rays.proj04.bean.TimeTableBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+
+public class TimeTableModle extends BaseModel<TimeTableBean> {
+
+	@Override
+	public long add(TimeTableBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public void update(TimeTableBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TimeTableBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(TimeTableBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	
+
+}

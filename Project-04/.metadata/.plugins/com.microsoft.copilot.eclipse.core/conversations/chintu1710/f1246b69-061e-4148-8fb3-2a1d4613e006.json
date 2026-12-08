@@ -1,0 +1,101 @@
+{
+  "conversationId": "f1246b69-061e-4148-8fb3-2a1d4613e006",
+  "title": "hello",
+  "requesterUsername": "chintu1710",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "hello"
+      },
+      "currentDocument": {
+        "uri": "/ORSproject04/src/main/java/in/co/rays/proj04/model/CourseModel.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "d239b845-605e-4e9f-a43d-c07e9abfd58c",
+      "role": "user",
+      "timestamp": "2026-12-08T06:05:41.351836500Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "d239b845-605e-4e9f-a43d-c07e9abfd58c",
+      "role": "copilot",
+      "timestamp": "2026-12-08T06:05:42.392113800Z"
+    },
+    {
+      "message": {
+        "text": "hi"
+      },
+      "currentDocument": {
+        "uri": "/ORSproject04/src/main/java/in/co/rays/proj04/model/CourseModel.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Ask",
+      "needToolCallConfirmation": true,
+      "turnId": "6a595e1f-7c92-4bc8-a210-97091a5c310a",
+      "role": "user",
+      "timestamp": "2026-12-08T06:06:17.261628700Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "6a595e1f-7c92-4bc8-a210-97091a5c310a",
+      "role": "copilot",
+      "timestamp": "2026-12-08T06:06:17.323489300Z"
+    }
+  ],
+  "creationDate": "2026-12-08T06:05:41.318561400Z",
+  "lastMessageDate": "2026-12-08T06:06:17.403376600Z"
+}

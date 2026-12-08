@@ -1,0 +1,7 @@
+package in.co.rays.proj04.model;
+
+import in.co.rays.proj04.bean.FacultyBean;
+
+public class FacultyModel extends BaseModel<FacultyBean> {
+
+}

@@ -1,0 +1,13 @@
+package in.co.rays.proj04test;
+
+public class TestCollage {
+	
+	public static void main(String[] args) {
+		
+		
+		add();
+		
+		
+	}
+	
+}

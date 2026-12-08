@@ -1,0 +1,45 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+
+import in.co.rays.proj04.bean.RoleBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+
+public class RoleModel extends BaseModel<RoleBean>{
+
+	@Override
+	public long add(RoleBean bean) throws ApplicationException, DuplicateRecordException {
+		
+		Connection conn = null;
+		pk = 0;
+		return 0;
+	}
+
+	@Override
+	public void update(RoleBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public RoleBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(RoleBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	
+	
+
+}

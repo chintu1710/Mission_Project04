@@ -1,0 +1,102 @@
+{
+  "conversationId": "644749a8-06b9-4a2b-8b78-c3930f50b08b",
+  "title": "please give me a add method",
+  "requesterUsername": "chintu1710",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "please give me a add method"
+      },
+      "currentDocument": {
+        "uri": "/ORSproject04/src/main/java/in/co/rays/proj04/model/SubjectModel.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "5bd784ee-524b-4e86-981d-5b40c5d6aa9e",
+      "role": "user",
+      "timestamp": "2026-12-07T11:36:35.839821400Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "5bd784ee-524b-4e86-981d-5b40c5d6aa9e",
+      "role": "copilot",
+      "timestamp": "2026-12-07T11:36:36.935594800Z"
+    },
+    {
+      "message": {
+        "text": "package in.co.rays.proj04.model;\r\n\r\nimport in.co.rays.proj04.bean.SubjectBean;\r\nimport in.co.rays.proj04.expetion.ApplicationException;\r\nimport in.co.rays.proj04.expetion.DuplicateRecordException;\r\n\r\npublic class SubjectModel extends BaseModel\u003cSubjectBean\u003e {\r\n\r\n\t@Override\r\n\tpublic long add(SubjectBean bean) throws ApplicationException, DuplicateRecordException {\r\n\t\t\r\n\t\treturn 0;\r\n\t}\r\n\r\n\t@Override\r\n\tpublic void update(SubjectBean bean) throws ApplicationException, DuplicateRecordException {\r\n\t\t// TODO Auto-generated method stub\r\n\t\t\r\n\t}\r\n\r\n\t@Override\r\n\tpublic String getTable() {\r\n\t\t// TODO Auto-generated method stub\r\n\t\treturn null;\r\n\t}\r\n\r\n\t@Override\r\n\tpublic SubjectBean getBean() {\r\n\t\t// TODO Auto-generated method stub\r\n\t\treturn null;\r\n\t}\r\n\r\n\t@Override\r\n\tpublic String getWhereClause(SubjectBean bean) {\r\n\t\t// TODO Auto-generated method stub\r\n\t\treturn null;\r\n\t}\r\n\t\r\n\t\r\n\t\r\n\r\n}\r\n"
+      },
+      "currentDocument": {
+        "uri": "/ORSproject04/src/main/java/in/co/rays/proj04/model/SubjectModel.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Auto",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "3c6f85e0-b2b8-4f80-82ea-cb2ff4a0a589",
+      "role": "user",
+      "timestamp": "2026-12-07T11:36:55.565987700Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "No model configuration found",
+              "code": -1
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "auto",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "3c6f85e0-b2b8-4f80-82ea-cb2ff4a0a589",
+      "role": "copilot",
+      "timestamp": "2026-12-07T11:36:55.670282900Z"
+    }
+  ],
+  "creationDate": "2026-12-07T11:36:35.807834800Z",
+  "lastMessageDate": "2026-12-07T11:36:55.735422100Z"
+}

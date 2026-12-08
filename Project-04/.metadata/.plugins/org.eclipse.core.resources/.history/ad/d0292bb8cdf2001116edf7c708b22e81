@@ -1,0 +1,56 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import in.co.rays.proj04.bean.CourseBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+import in.co.rays.proj04.util.JDBCDataSource;
+
+public class CourseModel extends BaseModel<CourseBean> {
+
+	@Override
+	public long add(CourseBean bean) throws ApplicationException, DuplicateRecordException {
+		
+		Connection conn = null;
+		
+		
+		try {
+			
+			conn = JDBCDataSource.getConnection();
+			conn.setAutoCommit(false);
+			
+			PreparedStatement pstmt = conn.prepareStatement("INSERT INTO" + getTable() + "VALUES(?,?,?,?,?,?,?)");
+			
+		} catch (Exception e) {
+			JDBCDataSource.trnRollBack(conn);
+		}
+		return bean.getId();
+	}
+
+	@Override
+	public void update(CourseBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public CourseBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(CourseBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

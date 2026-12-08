@@ -1,0 +1,15 @@
+package in.co.rays.proj04.bean;
+
+public class TimeTable {
+	
+	private String semester;
+	private String description;
+	private Date exam_date;
+	private String exam_time;
+	private long course_id;
+	private String course_name;
+	private long subject_id;
+	private String subject_name;
+	
+	
+}

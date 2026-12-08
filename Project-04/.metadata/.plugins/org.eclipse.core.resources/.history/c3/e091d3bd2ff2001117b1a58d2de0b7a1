@@ -1,0 +1,58 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+
+import in.co.rays.proj04.bean.FacultyBean;
+import in.co.rays.proj04.bean.RoleBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+import in.co.rays.proj04.util.JDBCDataSource;
+
+public class FacultyModel extends BaseModel<FacultyBean> {
+
+	@Override
+	public long add(FacultyBean bean) throws ApplicationException, DuplicateRecordException {
+		
+		Connection conn = null;
+		conn = JDBCDataSource.getConnection();
+
+		RoleBean existBean = findByName(bean.getCollegeName());
+
+		if (existBean != null) {
+			throw new DuplicateRecordException("role name already exist");
+		}
+		
+		
+		return 0;
+	}
+
+	private RoleBean findByName(String collegeName) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void update(FacultyBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public FacultyBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(FacultyBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

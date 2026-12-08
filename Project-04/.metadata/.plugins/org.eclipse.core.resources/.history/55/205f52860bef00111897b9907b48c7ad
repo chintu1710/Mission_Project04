@@ -1,0 +1,28 @@
+package in.co.rays.proj04test;
+
+import in.co.rays.proj04.bean.CollegeBean;
+import in.co.rays.proj04.model.CollegeModel;
+
+public class TestCollage {
+	
+	public static void main(String[] args) {
+		
+		
+		add();
+		
+		
+	}
+
+	private static void add() {
+		
+		
+		CollegeModel model = new CollegeModel();
+		CollegeBean bean = new CollegeBean();
+		
+		
+		bean.setName("Rays");
+		model.add(bean);
+	
+	}
+	
+}

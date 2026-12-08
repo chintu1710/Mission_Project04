@@ -1,0 +1,55 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+
+import in.co.rays.proj04.bean.CollegeBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+
+public class CollegeModel extends BaseModel<CollegeBean> {
+
+	@Override
+	public long add(CollegeBean bean) throws ApplicationException, DuplicateRecordException {
+		
+	Connection conn = null;	
+	int pk = 0;
+	
+	try {
+		
+		
+		conn = JDBCDataSource.getConnection();
+		pk =nextPK();
+	} catch (Exception e) {
+		// TODO: handle exception
+	}
+	
+		return 0;
+	}
+
+	@Override
+	public void update(CollegeBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public CollegeBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(CollegeBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	
+	
+
+}

@@ -1,0 +1,22 @@
+package in.co.rays.proj04.bean;
+
+public class SubjectBean extends BaseBean {
+	
+	
+	private String name;
+	private String description;
+	private long courseId;
+
+	@Override
+	public String getkey() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getValue() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

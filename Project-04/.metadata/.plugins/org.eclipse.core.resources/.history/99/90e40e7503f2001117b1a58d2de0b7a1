@@ -1,0 +1,61 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+
+import in.co.rays.proj04.bean.UserBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+
+public class UserModel  extends BaseModel<UserBean>{
+
+	@Override
+	public long add(UserBean bean) throws ApplicationException, DuplicateRecordException {
+		
+		
+		Connection conn = null;
+		UserBean existBean = findByLogin(bean.getLogin());
+		
+		if (existBean != bean) {
+			throw new DuplicateRecordException("Login already Exist");
+		}
+		
+		try {
+			
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+		return bean.getRoleId();
+	}
+
+	private UserBean findByLogin(String login) {
+		
+		UserBean bean = findByUniqueColumn("login", login);
+		return bean;	
+	}
+
+	@Override
+	public void update(UserBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(UserBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	
+}

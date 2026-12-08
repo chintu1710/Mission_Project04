@@ -1,0 +1,21 @@
+package in.co.rays.proj04test;
+
+public class TestCollage {
+	
+	public static void main(String[] args) {
+		
+		
+		add();
+		
+		public static void add() {
+			
+			CollageBean bean = new CollageBean();
+			CollageModel model = new CollageModel();
+			
+			
+			
+			
+		}
+	}
+
+}

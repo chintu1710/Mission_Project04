@@ -1,0 +1,72 @@
+package in.co.rays.proj04.model;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+
+import in.co.rays.proj04.bean.TimeTableBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+import in.co.rays.proj04.util.JDBCDataSource;
+
+public class TimeTableModle extends BaseModel<TimeTableBean> {
+
+	@Override
+	public long add(TimeTableBean bean) throws ApplicationException, DuplicateRecordException {
+		Connection conn = null;
+
+		try {
+
+			conn = JDBCDataSource.getConnection();
+			conn.setAutoCommit(false);
+
+			PreparedStatement pstmt = conn.prepareStatement("INSERT INTO" + getTable() + "VALUES(?,?,?,?,?,?,?,?)");
+
+			pstmt.setLong(1, nextPK());
+			pstmt.setString(2, bean.getSemester());
+			pstmt.setString(3, bean.getDescription());
+			pstmt.setDate(4, new java.sql.Date(bean.getExam_date().getTime()));
+			pstmt.setString(5, bean.getExam_time());
+			pstmt.setLong(6, bean.getCourse_id());
+			pstmt.setString(7, bean.getCourse_name());
+			pstmt.setLong(8, bean.getSubject_id());
+			pstmt.setString(9, bean.getSubject_name());
+			pstmt.setString(10, bean.getCreatedBy());
+			pstmt.setString(11, bean.getModifiedBy());
+			pstmt.setTimestamp(12, bean.getCreatedDatetime());
+			pstmt.setTimestamp(13, bean.getModifiedDatetime());
+
+			pstmt.executeUpdate();
+
+			System.out.println("Record inserted successfully");
+
+		} catch (Exception e) {
+			JDBCDataSource.trnRollBack(conn);
+		}
+		return bean.getId();
+	}
+
+	@Override
+	public void update(TimeTableBean bean) throws ApplicationException, DuplicateRecordException {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public String getTable() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public TimeTableBean getBean() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public String getWhereClause(TimeTableBean bean) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

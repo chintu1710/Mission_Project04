@@ -1,0 +1,7 @@
+package in.co.rays.proj04.bean;
+
+public class TimeTable {
+	
+	private String semester;
+
+}

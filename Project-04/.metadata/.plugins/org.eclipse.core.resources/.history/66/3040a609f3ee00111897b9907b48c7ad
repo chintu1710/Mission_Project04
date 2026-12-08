@@ -1,0 +1,15 @@
+package in.co.rays.proj04.model;
+
+import in.co.rays.proj04.bean.BaseBean;
+import in.co.rays.proj04.expetion.ApplicationException;
+import in.co.rays.proj04.expetion.DuplicateRecordException;
+
+public abstract class BaseModel<T extends BaseBean> {
+	
+	public abstract long add(T bean) throws ApplicationException, DuplicateRecordException;
+	
+	public abstract void update(T bean) throws ApplicationException, DuplicateRecordException;
+	
+	public abstract void String getTable();
+
+}
