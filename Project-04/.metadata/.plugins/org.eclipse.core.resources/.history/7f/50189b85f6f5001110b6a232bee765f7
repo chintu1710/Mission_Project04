@@ -1,0 +1,8 @@
+package in.co.rays.proj04.ctl;
+
+public interface ORSView {
+	
+	public String PAGE_FOLDER = "/jsp";
+	public String APP_CONTEXT = "/ORSproject04";
+
+}

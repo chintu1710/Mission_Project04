@@ -1,0 +1,26 @@
+package in.co.rays.proj04.ctl;
+
+
+import in.co.rays.proj04.bean.UserBean;
+import in.co.rays.proj04.model.BaseModel;
+import in.co.rays.proj04.model.UserModel;
+import jakarta.servlet.annotation.WebServlet;
+
+@WebServlet("/UserCtl")
+public class UserCtl extends BaseCtl<UserBean, UserModel> {
+
+	@Override
+	protected UserModel getModel() {
+		// TODO Auto-generated method stub
+		return new UserModel();
+	}
+
+	@Override
+	protected String getView() {
+		// TODO Auto-generated method stub
+		return ORSView.USER_CTL;
+	}
+
+
+
+}

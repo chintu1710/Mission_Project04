@@ -1,0 +1,8 @@
+package in.co.rays.proj04.ctl;
+
+import in.co.rays.proj04.bean.BaseBean;
+import in.co.rays.proj04.model.BaseModel;
+
+public class BaseListCtl<B extends BaseBean, M extends BaseModel> extends BaseCtl<B, M> {
+
+}

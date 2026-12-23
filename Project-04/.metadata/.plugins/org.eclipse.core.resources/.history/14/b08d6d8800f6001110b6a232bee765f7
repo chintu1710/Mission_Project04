@@ -1,0 +1,24 @@
+package in.co.rays.proj04.ctl;
+
+import java.io.IOException;
+
+import in.co.rays.proj04.model.BaseModel;
+
+
+public class UserCtl extends BaseCtl {
+
+	@Override
+	protected BaseModel getModel() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	protected String getView() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	
+
+}

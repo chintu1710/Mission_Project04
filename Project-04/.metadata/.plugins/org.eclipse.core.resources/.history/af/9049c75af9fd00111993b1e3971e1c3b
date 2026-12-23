@@ -1,0 +1,23 @@
+package in.co.rays.proj04.ctl;
+
+
+import in.co.rays.proj04.model.BaseModel;
+import in.co.rays.proj04.model.UserModel;
+import jakarta.servlet.annotation.WebServlet;
+
+@WebServlet("/UserCtl")
+public class UserCtl extends BaseCtl {
+
+	@Override
+	protected BaseModel getModel() {
+
+		return new UserModel();
+	}
+
+	@Override
+	protected String getView() {
+
+		return ORSView.WELCOME_VIEW;
+	}
+
+}
