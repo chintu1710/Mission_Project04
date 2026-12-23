@@ -100,7 +100,10 @@
 		</dependency>
 
 	</dependencies>
-	<plugins>
+	<build>
+		<finalName>ORSproject04</finalName>
+
+		<plugins>
 
 			<!-- Java Compiler Plugin -->
 			<plugin>
@@ -133,4 +136,5 @@
 			</plugin>
 
 		</plugins>
+	</build>
 </project>

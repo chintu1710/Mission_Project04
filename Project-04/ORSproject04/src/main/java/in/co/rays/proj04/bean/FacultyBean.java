@@ -1,6 +1,6 @@
 package in.co.rays.proj04.bean;
 
-import java.sql.Date;
+import java.util.Date;
 import java.sql.ResultSet;
 
 public class FacultyBean extends BaseBean {
@@ -78,6 +78,7 @@ public class FacultyBean extends BaseBean {
 	public void setGender(String gender) {
 		this.gender = gender;
 	}
+
 
 	public Date getDob() {
 		return dob;

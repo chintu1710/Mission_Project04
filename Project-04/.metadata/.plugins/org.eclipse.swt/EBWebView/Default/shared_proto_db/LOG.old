@@ -1,3 +1,5 @@
-2026/12/08-11:29:58.008 2ab0 Reusing MANIFEST C:\Project-04\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/08-11:29:58.009 2ab0 Recovering log #3
-2026/12/08-11:29:58.009 2ab0 Reusing old log C:\Project-04\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/23-12:40:58.527 3174 Recovering log #31
+2026/12/23-12:40:58.527 3174 Level-0 table #33: started
+2026/12/23-12:40:58.527 3174 Level-0 table #33: 0 bytes OK
+2026/12/23-12:40:58.542 3174 Delete type=0 #31
+2026/12/23-12:40:58.542 3174 Delete type=3 #29

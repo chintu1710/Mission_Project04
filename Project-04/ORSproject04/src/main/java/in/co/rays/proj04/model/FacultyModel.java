@@ -18,7 +18,7 @@ public class FacultyModel extends BaseModel<FacultyBean> {
 			conn.setAutoCommit(false);
 
 			PreparedStatement pstmt = conn
-					.prepareStatement("INSERT INTO ST_FACULTY  VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
+					.prepareStatement("INSERT INTO"+ getTable() + "VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)");
 			pstmt.setInt(1, nextPK());
 			pstmt.setLong(2, bean.getCollegeId());
 			pstmt.setString(3, bean.getCollegeName());
@@ -53,7 +53,7 @@ public class FacultyModel extends BaseModel<FacultyBean> {
 			conn = JDBCDataSource.getConnection();
 			conn.setAutoCommit(false);
 			PreparedStatement pstmt = conn.prepareStatement(
-					"UPDATE ST_FACULTY SET COLLEGE_ID=?,COLLEGE_NAME=?,FIRST_NAME=?,LAST_NAME=?,EMAIL=?,MOBILE_NO=?,ADDRESS=?,GENDER=?,DATE_OF_BIRTH=? WHERE ID=?");
+					"UPDATE" + getTable() +  "COLLEGE_ID=?,COLLEGE_NAME=?,FIRST_NAME=?,LAST_NAME=?,EMAIL=?,MOBILE_NO=?,ADDRESS=?,GENDER=?,DATE_OF_BIRTH=? WHERE ID=?");
 			pstmt.setLong(1, bean.getCollegeId());
 			pstmt.setString(2, bean.getCollegeName());
 			pstmt.setString(3, bean.getFirstName());
@@ -101,4 +101,8 @@ public class FacultyModel extends BaseModel<FacultyBean> {
 		return sql.toString();
 	}
 
+	public FacultyBean findByEmail(String email) {
+		FacultyBean bean=findByUniqueColumn("email", email);
+		return bean;
+	}
 }

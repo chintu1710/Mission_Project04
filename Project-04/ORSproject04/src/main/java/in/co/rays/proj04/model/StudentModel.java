@@ -116,8 +116,6 @@ public class StudentModel extends BaseModel<StudentBean> {
 		if (bean != null) {
 			if (bean.getId() > 0) {
 				sql.append(" and id = " + bean.getId());
-			}if (bean.getFirstName() != null && bean.getFirstName().length() > 0) {
-				sql.append(" and firstName = '" + bean.getFirstName() + "'");
 			}
 			
 		}
