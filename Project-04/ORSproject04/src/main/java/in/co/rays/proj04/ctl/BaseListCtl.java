@@ -1,6 +1,7 @@
 package in.co.rays.proj04.ctl;
 
 import java.io.IOException;
+import java.util.List;
 
 import in.co.rays.proj04.bean.BaseBean;
 import in.co.rays.proj04.model.BaseModel;
@@ -13,6 +14,13 @@ public abstract class BaseListCtl<B extends BaseBean, M extends BaseModel> exten
 	@Override
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
+
+		M model = getModel();
+		B bean = populate(request);
+		int pageNo = 1;
+		int pageSize = 10;
+
+		List<B> list = model.search(bean, pageNo, pageSize);
 
 	}
 

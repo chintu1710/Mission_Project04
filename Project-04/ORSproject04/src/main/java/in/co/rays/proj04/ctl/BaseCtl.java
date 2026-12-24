@@ -11,10 +11,6 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
-// Generic operation
-// Default operation
-// Generic work flow
-// Constant buttons and keys
 public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends HttpServlet {
 
 	public static final String OP_SAVE = "Save";
