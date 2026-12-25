@@ -63,9 +63,7 @@ public class ServletUtility {
 	}
 
 	public static void setSuccessMessage(String msg, HttpServletRequest request) {
-		setMessage(BaseCtl.MSG_SUCCESS, msg, request);
-		setMessage(BaseCtl.HAS_ERROR, "false", request);
-		setMessage(BaseCtl.MESSAGE, msg, request);
+		request.setAttribute(BaseCtl.MSG_SUCCESS, msg);
 	}
 
 	public static String getSuccessMessage(HttpServletRequest request) {

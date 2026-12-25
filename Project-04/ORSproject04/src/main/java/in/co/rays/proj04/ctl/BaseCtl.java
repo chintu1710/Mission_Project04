@@ -66,14 +66,13 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
 		try {
 			if (bean.getId() > 0) {
 				model.update(bean);
-				request.setAttribute(MSG_SUCCESS, "record updated successfully");
+				ServletUtility.setSuccessMessage("record updated successfully", request);
 			} else {
 				model.add(bean);
-				request.setAttribute(MSG_SUCCESS, "record saved successfully");
-
+				ServletUtility.setSuccessMessage("record saved successfully", request);
 			}
 		} catch (DuplicateRecordException e) {
-			request.setAttribute(MSG_ERROR, "record already exist");
+			ServletUtility.setErrorMessage("record already exist", request);
 		}
 
 		ServletUtility.forward(getView(), request, response);
