@@ -11,6 +11,10 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
+// Generic operation
+// Default operation
+// Generic work flow
+// Constant buttons and keys
 public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends HttpServlet {
 
 	public static final String OP_SAVE = "Save";
@@ -66,13 +70,14 @@ public abstract class BaseCtl<B extends BaseBean, M extends BaseModel> extends H
 		try {
 			if (bean.getId() > 0) {
 				model.update(bean);
-				ServletUtility.setSuccessMessage("record updated successfully", request);
+				request.setAttribute(MSG_SUCCESS, "record updated successfully");
 			} else {
 				model.add(bean);
-				ServletUtility.setSuccessMessage("record saved successfully", request);
+				request.setAttribute(MSG_SUCCESS, "record saved successfully");
+
 			}
 		} catch (DuplicateRecordException e) {
-			ServletUtility.setErrorMessage("record already exist", request);
+			request.setAttribute(MSG_ERROR, "record already exist");
 		}
 
 		ServletUtility.forward(getView(), request, response);
